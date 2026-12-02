@@ -54,7 +54,7 @@ GitHub Pages と対応する GitHub 環境・配備記録に限定する。
 配備記録を inactive にし、記録を削除し、環境設定を削除する。
 削除後は API で不在を確認し、main 配備・他ブランチの手動実行で再生成がないか確認する。
 GitHub の配備記録の削除と、外部 provider の runtime 削除は区別する。
-実施結果は ToDo #2386 の製品台帳に ID・時刻・応答とともに記録する。
+デプロイの実施結果は社内の台帳に記録します。
 
 ## レビュー規則と完了条件
 
@@ -78,7 +78,7 @@ GitHub の公式仕様:
 [配備記録の削除](https://docs.github.com/en/rest/deployments/deployments)、
 [環境の削除](https://docs.github.com/en/rest/deployments/environments)。
 
-## 実施結果（2026-10-12、ToDo #2386）
+## 実施結果（2026-10-12）
 
 [PR #100](https://github.com/AutoDevJapan/GoDD-Design-Systems/pull/100) を
 別モデルの Must なし・同一 head の schema / gitleaks / CodeQL 成功後にマージした。
@@ -107,5 +107,4 @@ Git archive ref と検証済み Git bundle（1,862,177 bytes）を保全した�
 起動自体は可能だが公開ジョブは実行されない。
 この結果は GitHub の指定範囲の廃止であり、実 ID 未確認の Vercel 全体を削除したという意味ではない。
 
-製品台帳: `D:/CC/Tools/prd-only-2344/remaining-products/results/GoDD-Design-Systems.json`。
-親 ToDo #2344 の全製品完了を示すものではない。
+デプロイの実施結果は社内の台帳に記録しています。
